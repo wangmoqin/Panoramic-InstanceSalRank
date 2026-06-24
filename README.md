@@ -1,0 +1,2 @@
+# Panoramic-InstanceSalRank
+一种基于transformer的全景视频显著性排序方法
